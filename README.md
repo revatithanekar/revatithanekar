@@ -4,7 +4,7 @@
 
 ### 🚀 B.Tech Information Technology Student | Full Stack Developer in Progress | Python Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Building+Real+World+Projects;Learning+Full+Stack+Development+MySQL+React;Python+%7C+JavaScript+%7C+React;Future+Software+Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Building+Real+World+Projects;Learning+Full+Stack+Development+MySQL+React;Python+%7C+JavaScript+%7C+React+%7C+Mysql+%7C;Future+Software+Engineer" />
 
 <p>
 <a href="https://github.com/revatithanekar"><img src="https://komarev.com/ghpvc/?username=revatithanekar&style=for-the-badge&color=blue"/></a>
@@ -70,7 +70,7 @@ Real-time messaging application.
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css"/>
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,MySql,React,springboot"/>
 </p>
 
 ### Frameworks
