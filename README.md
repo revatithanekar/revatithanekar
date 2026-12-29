@@ -47,6 +47,8 @@ https://revatithanekar.github.io/
 ---
 
 # 🚀 Featured Projects
+## ONLINE BANKING SIMULATION
+Banking system for transitions and records
 
 ## 🏨 Hostel Leave Management System
 Modern leave approval system with dashboard and authentication.
@@ -60,19 +62,6 @@ Responsive astrology web application with modern UI.
 Real-time messaging application.
 
 ---
-
-## 📝 Interactive Quiz Application
-JavaScript quiz application with scoring.
-
-
-
-## 🎓 E-Learning Platform
-Responsive learning platform UI.
-
-
-
-## 💼 Personal Portfolio
-Modern developer portfolio.
 
 
 
